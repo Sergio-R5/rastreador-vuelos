@@ -1,0 +1,949 @@
+{
+  "search_metadata": {
+    "id": "6b27ed05934695e778b75a12",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JpQRbKnFucvw8t8oQaMuLsXDQj2Iu8qURKujhAXGhKw/6b27ed05934695e778b75a12.json",
+    "markdown_endpoint": "https://serpapi.com/searches/JpQRbKnFucvw8t8oQaMuLsXDQj2Iu8qURKujhAXGhKw/6b27ed05934695e778b75a12.md",
+    "created_at": "2026-12-20 14:58:13 UTC",
+    "processed_at": "2026-12-20 14:58:13 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=CLP&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDU0NMcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTRqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+    "raw_html_file": "https://serpapi.com/searches/JpQRbKnFucvw8t8oQaMuLsXDQj2Iu8qURKujhAXGhKw/6b27ed05934695e778b75a12.html",
+    "prettify_html_file": "https://serpapi.com/searches/JpQRbKnFucvw8t8oQaMuLsXDQj2Iu8qURKujhAXGhKw/6b27ed05934695e778b75a12.prettify",
+    "total_time_taken": 1.62
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "es",
+    "gl": "cl",
+    "type": "1",
+    "departure_id": "SCL",
+    "arrival_id": "GIG,SDU",
+    "outbound_date": "2027-02-05",
+    "return_date": "2027-02-14",
+    "currency": "CLP"
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 04:36"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 08:50"
+          },
+          "duration": 254,
+          "airplane": "Airbus A321",
+          "airline": "JetSMART",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+          "travel_class": "Economy",
+          "flight_number": "JA 762",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Carbon emissions estimate: 256 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 254,
+      "carbon_emissions": {
+        "this_flight": 256000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -14
+      },
+      "price": 390883,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZLUVRjMk1ob0xDT1B0RnhBQUdnTkRURkE0SEhEUXJBST0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkpBIiwiNzYyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 05:11"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 09:25"
+          },
+          "duration": 254,
+          "airplane": "Airbus A321",
+          "airline": "JetSMART",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+          "travel_class": "Economy",
+          "flight_number": "JA 752",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Carbon emissions estimate: 256 kg"
+          ]
+        }
+      ],
+      "total_duration": 254,
+      "carbon_emissions": {
+        "this_flight": 256000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -14
+      },
+      "price": 390883,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZLUVRjMU1ob0xDT1B0RnhBQUdnTkRURkE0SEhEUXJBST0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkpBIiwiNzUyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 05:55"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 10:05"
+          },
+          "duration": 250,
+          "airplane": "Airbus A320neo",
+          "airline": "Sky Airline",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+          "travel_class": "Economy",
+          "flight_number": "H2 1814",
+          "ticket_also_sold_by": [
+            "Gol"
+          ],
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 203 kg"
+          ]
+        }
+      ],
+      "total_duration": 250,
+      "carbon_emissions": {
+        "this_flight": 203000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -32
+      },
+      "price": 440703,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1pJTWpFNE1UUWFDd2ovOGhvUUFCb0RRMHhRT0J4dytkSUMiLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkgyIiwiMTgxNCJdXV0="
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 06:51"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 11:05"
+          },
+          "duration": 254,
+          "airplane": "Airbus A320",
+          "airline": "JetSMART",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+          "travel_class": "Economy",
+          "flight_number": "JA 754",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Carbon emissions estimate: 259 kg"
+          ]
+        }
+      ],
+      "total_duration": 254,
+      "carbon_emissions": {
+        "this_flight": 260000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -13
+      },
+      "price": 470053,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZLUVRjMU5Cb0xDS1hZSEJBQUdnTkRURkE0SEhEQzZRST0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkpBIiwiNzU0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 16:11"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 20:25"
+          },
+          "duration": 254,
+          "airplane": "Airbus A320",
+          "airline": "JetSMART",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+          "travel_class": "Economy",
+          "flight_number": "JA 758",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Carbon emissions estimate: 259 kg"
+          ]
+        }
+      ],
+      "total_duration": 254,
+      "carbon_emissions": {
+        "this_flight": 260000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -13
+      },
+      "price": 470053,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZLUVRjMU9Cb0xDS1hZSEJBQUdnTkRURkE0SEhEQzZRST0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkpBIiwiNzU4Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 07:30"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 11:40"
+          },
+          "duration": 250,
+          "airplane": "Airbus A320neo",
+          "airline": "Sky Airline",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+          "travel_class": "Economy",
+          "flight_number": "H2 620",
+          "ticket_also_sold_by": [
+            "Gol"
+          ],
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 203 kg"
+          ]
+        }
+      ],
+      "total_duration": 250,
+      "carbon_emissions": {
+        "this_flight": 203000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -32
+      },
+      "price": 480292,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZJTWpZeU1Cb0xDS1NvSFJBQUdnTkRURkE0SEhDeThRST0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkgyIiwiNjIwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 06:05"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Hercílio Luz",
+            "id": "FLN",
+            "time": "2027-02-05 09:25"
+          },
+          "duration": 200,
+          "airplane": "Airbus A321",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 718",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 201 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Group"
+        },
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Hercílio Luz",
+            "id": "FLN",
+            "time": "2027-02-05 17:55"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 19:25"
+          },
+          "duration": 90,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 9021",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 89 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Brasil"
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 510,
+          "name": "Aeropuerto Internacional Hercílio Luz",
+          "id": "FLN"
+        }
+      ],
+      "total_duration": 800,
+      "carbon_emissions": {
+        "this_flight": 291000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -3
+      },
+      "price": 494582,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ3hNUVRjeE9IeE1RVGt3TWpFYUN3ajJseDRRQUJvRFEweFFPQnh3c2Z3QyIsW1siU0NMIiwiMjAyNy0wMi0wNSIsIkZMTiIsbnVsbCwiTEEiLCI3MTgiXSxbIkZMTiIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkxBIiwiOTAyMSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 05:35"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 09:40"
+          },
+          "duration": 245,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 776",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 255 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Group"
+        }
+      ],
+      "total_duration": 245,
+      "carbon_emissions": {
+        "this_flight": 256000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -14
+      },
+      "price": 496659,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZNUVRjM05ob0xDSk9vSGhBQUdnTkRURkE0SEhEOS9RST0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkxBIiwiNzc2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 11:00"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 15:05"
+          },
+          "duration": 245,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 784",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 255 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Group"
+        }
+      ],
+      "total_duration": 245,
+      "carbon_emissions": {
+        "this_flight": 256000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -14
+      },
+      "price": 541319,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZNUVRjNE5Cb0xDSWVGSVJBQUdnTkRURkE0SEhDcW9BTT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkxBIiwiNzg0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 07:25"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 11:30"
+          },
+          "duration": 245,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 778",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 255 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Group"
+        }
+      ],
+      "total_duration": 245,
+      "carbon_emissions": {
+        "this_flight": 256000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -14
+      },
+      "price": 542334,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZNUVRjM09Cb0xDUDZNSVJBQUdnTkRURkE0SEhDT29RTT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkxBIiwiNzc4Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 16:45"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 20:50"
+          },
+          "duration": 245,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 8107",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 255 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Brasil"
+        }
+      ],
+      "total_duration": 245,
+      "carbon_emissions": {
+        "this_flight": 256000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -14
+      },
+      "price": 560604,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1pNUVRneE1EY2FDd2pjbXlJUUFCb0RRMHhRT0J4d2xLOEQiLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkxBIiwiODEwNyJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 12:45"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional de Galeão",
+            "id": "GIG",
+            "time": "2027-02-05 16:50"
+          },
+          "duration": 245,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 780",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 255 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Group"
+        }
+      ],
+      "total_duration": 245,
+      "carbon_emissions": {
+        "this_flight": 256000,
+        "typical_for_this_route": 299000,
+        "difference_percent": -14
+      },
+      "price": 561619,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZ1ZNUVRjNE1Cb0xDTk9qSWhBQUdnTkRURkE0SEhENHJ3TT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJHSUciLG51bGwsIkxBIiwiNzgwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 14:45"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Presidente Juscelino Kubitschek",
+            "id": "BSB",
+            "time": "2027-02-05 19:00"
+          },
+          "duration": 255,
+          "airplane": "Airbus A321",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 8109",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 275 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Brasil"
+        },
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Presidente Juscelino Kubitschek",
+            "id": "BSB",
+            "time": "2027-02-06 07:00"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Santos Dumont",
+            "id": "SDU",
+            "time": "2027-02-06 08:45"
+          },
+          "duration": 105,
+          "airplane": "Airbus A319",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 3792",
+          "legroom": "74 cm",
+          "extensions": [
+            "Below average legroom (74 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 116 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Brasil"
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 720,
+          "name": "Aeropuerto Internacional Presidente Juscelino Kubitschek",
+          "id": "BSB"
+        }
+      ],
+      "total_duration": 1080,
+      "carbon_emissions": {
+        "this_flight": 392000,
+        "typical_for_this_route": 299000,
+        "difference_percent": 31
+      },
+      "price": 585688,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUW1wcWFVVmhPRVF6VjJ0QlJqWk5iRUZDUnkwdExTMHRMUzB0Y0dwaVoyRXhORUZCUVVGQlIzTnVOMUZaVFZOWVVsVkJFZzFNUVRneE1EbDhURUV6TnpreUdnc0kyTjhqRUFBYUEwTk1VRGdjY0xyQ0F3PT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJCU0IiLG51bGwsIkxBIiwiODEwOSJdLFsiQlNCIiwiMjAyNy0wMi0wNiIsIlNEVSIsbnVsbCwiTEEiLCIzNzkyIl1dXQ=="
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 390883,
+    "price_level": "high",
+    "typical_price_range": [
+      260000,
+      390000
+    ],
+    "price_history": [
+      [
+        1792551600,
+        324296
+      ],
+      [
+        1792638000,
+        346256
+      ],
+      [
+        1792724400,
+        345514
+      ],
+      [
+        1792810800,
+        347610
+      ],
+      [
+        1792897200,
+        347610
+      ],
+      [
+        1792983600,
+        347610
+      ],
+      [
+        1793070000,
+        352209
+      ],
+      [
+        1793156400,
+        350445
+      ],
+      [
+        1793242800,
+        348458
+      ],
+      [
+        1793329200,
+        332432
+      ],
+      [
+        1793415600,
+        333127
+      ],
+      [
+        1793502000,
+        333102
+      ],
+      [
+        1793588400,
+        333127
+      ],
+      [
+        1793674800,
+        331671
+      ],
+      [
+        1793761200,
+        302151
+      ],
+      [
+        1793847600,
+        332303
+      ],
+      [
+        1793934000,
+        327870
+      ],
+      [
+        1794020400,
+        356010
+      ],
+      [
+        1794106800,
+        356010
+      ],
+      [
+        1794193200,
+        356010
+      ],
+      [
+        1794279600,
+        329155
+      ],
+      [
+        1794366000,
+        328455
+      ],
+      [
+        1794452400,
+        336754
+      ],
+      [
+        1794538800,
+        339909
+      ],
+      [
+        1794625200,
+        341183
+      ],
+      [
+        1794711600,
+        341183
+      ],
+      [
+        1794798000,
+        341183
+      ],
+      [
+        1794884400,
+        343871
+      ],
+      [
+        1794970800,
+        344748
+      ],
+      [
+        1795057200,
+        343957
+      ],
+      [
+        1795143600,
+        346707
+      ],
+      [
+        1795230000,
+        348247
+      ],
+      [
+        1795316400,
+        348247
+      ],
+      [
+        1795402800,
+        348247
+      ],
+      [
+        1795489200,
+        352039
+      ],
+      [
+        1795575600,
+        352142
+      ],
+      [
+        1795662000,
+        357145
+      ],
+      [
+        1795748400,
+        355631
+      ],
+      [
+        1795834800,
+        385262
+      ],
+      [
+        1795921200,
+        347822
+      ],
+      [
+        1796007600,
+        328899
+      ],
+      [
+        1796094000,
+        323900
+      ],
+      [
+        1796180400,
+        375476
+      ],
+      [
+        1796266800,
+        376446
+      ],
+      [
+        1796353200,
+        373847
+      ],
+      [
+        1796439600,
+        439051
+      ],
+      [
+        1796526000,
+        373451
+      ],
+      [
+        1796612400,
+        373451
+      ],
+      [
+        1796698800,
+        373008
+      ],
+      [
+        1796785200,
+        377166
+      ],
+      [
+        1796871600,
+        364700
+      ],
+      [
+        1796958000,
+        371323
+      ],
+      [
+        1797044400,
+        371555
+      ],
+      [
+        1797130800,
+        371555
+      ],
+      [
+        1797217200,
+        345029
+      ],
+      [
+        1797303600,
+        374846
+      ],
+      [
+        1797390000,
+        372785
+      ],
+      [
+        1797476400,
+        371962
+      ],
+      [
+        1797562800,
+        365815
+      ],
+      [
+        1797649200,
+        344910
+      ],
+      [
+        1797735600,
+        390883
+      ]
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "SCL",
+            "name": "Aeropuerto Internacional Arturo Merino Benítez"
+          },
+          "city": "Santiago",
+          "country": "Chile",
+          "country_code": "CL",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpDde4uka4doBsXbshQy4M_6et9NZ4XeEv9aoG8YinL-iQ73D-8RN_FUnvMZnHG6E-HkyVkW8_FQyAAA",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu8XbKo--iOQm3xQMbMlH3CvyC0_8ugOijIGErV6oc-P-94_9SCS4cCukIHsMudloel-9wvxUwcEtdupw_blbMqnBZHsdfxRBlxceNOVE"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "GIG",
+            "name": "Aeropuerto Internacional de Galeão"
+          },
+          "city": "Río de Janeiro",
+          "country": "Brasil",
+          "country_code": "BR",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDd6Ze9MtuIeTJBVWMwK9OotPAbvk-9a44rM24ml7yiZ_v6rwcAZxrUdq4f6mo1KXY0MlYhFX1seKzUQ",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJH2VOE_wpSKiJHcyknpXIdTof6XBD0txz2n8GlfXvuRt2Fx4AU83INbZOx2vSTQWBAxkfG05Kog0XNA9ebOwWqKTfKFS0KGEzfeclVqQ"
+        },
+        {
+          "airport": {
+            "id": "SDU",
+            "name": "Aeropuerto Santos Dumont"
+          },
+          "city": "Río de Janeiro",
+          "country": "Brasil",
+          "country_code": "BR",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDd6Ze9MtuIeTJBVWMwK9OotPAbvk-9a44rM24ml7yiZ_v6rwcAZxrUdq4f6mo1KXY0MlYhFX1seKzUQ",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJH2VOE_wpSKiJHcyknpXIdTof6XBD0txz2n8GlfXvuRt2Fx4AU83INbZOx2vSTQWBAxkfG05Kog0XNA9ebOwWqKTfKFS0KGEzfeclVqQ"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "GIG",
+            "name": "Aeropuerto Internacional de Galeão"
+          },
+          "city": "Río de Janeiro",
+          "country": "Brasil",
+          "country_code": "BR",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDd6Ze9MtuIeTJBVWMwK9OotPAbvk-9a44rM24ml7yiZ_v6rwcAZxrUdq4f6mo1KXY0MlYhFX1seKzUQ",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJH2VOE_wpSKiJHcyknpXIdTof6XBD0txz2n8GlfXvuRt2Fx4AU83INbZOx2vSTQWBAxkfG05Kog0XNA9ebOwWqKTfKFS0KGEzfeclVqQ"
+        },
+        {
+          "airport": {
+            "id": "SDU",
+            "name": "Aeropuerto Santos Dumont"
+          },
+          "city": "Río de Janeiro",
+          "country": "Brasil",
+          "country_code": "BR",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDd6Ze9MtuIeTJBVWMwK9OotPAbvk-9a44rM24ml7yiZ_v6rwcAZxrUdq4f6mo1KXY0MlYhFX1seKzUQ",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJH2VOE_wpSKiJHcyknpXIdTof6XBD0txz2n8GlfXvuRt2Fx4AU83INbZOx2vSTQWBAxkfG05Kog0XNA9ebOwWqKTfKFS0KGEzfeclVqQ"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "SCL",
+            "name": "Aeropuerto Internacional Arturo Merino Benítez"
+          },
+          "city": "Santiago",
+          "country": "Chile",
+          "country_code": "CL",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpDde4uka4doBsXbshQy4M_6et9NZ4XeEv9aoG8YinL-iQ73D-8RN_FUnvMZnHG6E-HkyVkW8_FQyAAA",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu8XbKo--iOQm3xQMbMlH3CvyC0_8ugOijIGErV6oc-P-94_9SCS4cCukIHsMudloel-9wvxUwcEtdupw_blbMqnBZHsdfxRBlxceNOVE"
+        }
+      ]
+    }
+  ]
+}

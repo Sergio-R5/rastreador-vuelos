@@ -1,0 +1,329 @@
+{
+  "search_metadata": {
+    "id": "6b27ecfa0d7c5d9dbef040a9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/yhWF0hwwXGOhMOd78Eatzr-cRWi7hg66ChwlkxOunQ8/6b27ecfa0d7c5d9dbef040a9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/yhWF0hwwXGOhMOd78Eatzr-cRWi7hg66ChwlkxOunQ8/6b27ecfa0d7c5d9dbef040a9.md",
+    "created_at": "2026-12-20 14:58:02 UTC",
+    "processed_at": "2026-12-20 14:58:02 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=CLP&tfs=CBwQAhoeEgoyMDI3LTAyLTA1agcIARIDU0NMcgcIARIDQVJJGh4SCjIwMjctMDItMTRqBwgBEgNBUklyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+    "raw_html_file": "https://serpapi.com/searches/yhWF0hwwXGOhMOd78Eatzr-cRWi7hg66ChwlkxOunQ8/6b27ecfa0d7c5d9dbef040a9.html",
+    "prettify_html_file": "https://serpapi.com/searches/yhWF0hwwXGOhMOd78Eatzr-cRWi7hg66ChwlkxOunQ8/6b27ecfa0d7c5d9dbef040a9.prettify",
+    "total_time_taken": 1.9
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "es",
+    "gl": "cl",
+    "type": "1",
+    "departure_id": "SCL",
+    "arrival_id": "ARI",
+    "outbound_date": "2027-02-05",
+    "return_date": "2027-02-14",
+    "currency": "CLP"
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 04:51"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Chacalluta",
+            "id": "ARI",
+            "time": "2027-02-05 07:28"
+          },
+          "duration": 157,
+          "airplane": "Airbus A321neo",
+          "airline": "Sky Airline",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+          "travel_class": "Economy",
+          "flight_number": "H2 300",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 126 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 157,
+      "carbon_emissions": {
+        "this_flight": 127000,
+        "typical_for_this_route": 174000,
+        "difference_percent": -27
+      },
+      "price": 192760,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+      "departure_token": "WyJDalJJUVVKNFptUm5TbXhWWm05QlVuUmZUbEZDUnkwdExTMHRMUzB0TFhaMGMyVXhNa0ZCUVVGQlIzTnVOMUJ2UnpkM2IyOUJFZ1ZJTWpNd01Cb0xDUGpoQ3hBQUdnTkRURkE0SEhDZ2xBRT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJBUkkiLG51bGwsIkgyIiwiMzAwIl1dXQ=="
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 18:53"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Chacalluta",
+            "id": "ARI",
+            "time": "2027-02-05 21:30"
+          },
+          "duration": 157,
+          "airplane": "Airbus A321neo",
+          "airline": "Sky Airline",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+          "travel_class": "Economy",
+          "flight_number": "H2 1308",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 126 kg"
+          ]
+        }
+      ],
+      "total_duration": 157,
+      "carbon_emissions": {
+        "this_flight": 127000,
+        "typical_for_this_route": 174000,
+        "difference_percent": -27
+      },
+      "price": 203980,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/H2.png",
+      "departure_token": "WyJDalJJUVVKNFptUm5TbXhWWm05QlVuUmZUbEZDUnkwdExTMHRMUzB0TFhaMGMyVXhNa0ZCUVVGQlIzTnVOMUJ2UnpkM2IyOUJFZ1pJTWpFek1EZ2FDd2pNdVF3UUFCb0RRMHhRT0J4dzhad0IiLFtbIlNDTCIsIjIwMjctMDItMDUiLCJBUkkiLG51bGwsIkgyIiwiMTMwOCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 06:50"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Chacalluta",
+            "id": "ARI",
+            "time": "2027-02-05 09:30"
+          },
+          "duration": 160,
+          "airplane": "Airbus A321",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 942",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 173 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Chile"
+        }
+      ],
+      "total_duration": 160,
+      "carbon_emissions": {
+        "this_flight": 173000,
+        "typical_for_this_route": 174000,
+        "difference_percent": -1
+      },
+      "price": 220208,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUVVKNFptUm5TbXhWWm05QlVuUmZUbEZDUnkwdExTMHRMUzB0TFhaMGMyVXhNa0ZCUVVGQlIzTnVOMUJ2UnpkM2IyOUJFZ1ZNUVRrME1ob0xDTEM0RFJBQUdnTkRURkE0SEhDdXFRRT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJBUkkiLG51bGwsIkxBIiwiOTQyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 20:41"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Chacalluta",
+            "id": "ARI",
+            "time": "2027-02-05 23:19"
+          },
+          "duration": 158,
+          "airplane": "Airbus A321",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 184",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 173 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Group"
+        }
+      ],
+      "total_duration": 158,
+      "carbon_emissions": {
+        "this_flight": 173000,
+        "typical_for_this_route": 174000,
+        "difference_percent": -1
+      },
+      "price": 220208,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUVVKNFptUm5TbXhWWm05QlVuUmZUbEZDUnkwdExTMHRMUzB0TFhaMGMyVXhNa0ZCUVVGQlIzTnVOMUJ2UnpkM2IyOUJFZ1ZNUVRFNE5Cb0xDTEM0RFJBQUdnTkRURkE0SEhDdXFRRT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJBUkkiLG51bGwsIkxBIiwiMTg0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 04:39"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Chacalluta",
+            "id": "ARI",
+            "time": "2027-02-05 07:16"
+          },
+          "duration": 157,
+          "airplane": "Airbus A321",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 180",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 173 kg"
+          ],
+          "overnight": true,
+          "plane_and_crew_by": "Latam Airlines Group"
+        }
+      ],
+      "total_duration": 157,
+      "carbon_emissions": {
+        "this_flight": 173000,
+        "typical_for_this_route": 174000,
+        "difference_percent": -1
+      },
+      "price": 223669,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUVVKNFptUm5TbXhWWm05QlVuUmZUbEZDUnkwdExTMHRMUzB0TFhaMGMyVXhNa0ZCUVVGQlIzTnVOMUJ2UnpkM2IyOUJFZ1ZNUVRFNE1Cb0xDTFhURFJBQUdnTkRURkE0SEhDRHJBRT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJBUkkiLG51bGwsIkxBIiwiMTgwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Aeropuerto Internacional Arturo Merino Benítez",
+            "id": "SCL",
+            "time": "2027-02-05 18:30"
+          },
+          "arrival_airport": {
+            "name": "Aeropuerto Internacional Chacalluta",
+            "id": "ARI",
+            "time": "2027-02-05 21:08"
+          },
+          "duration": 158,
+          "airplane": "Airbus A320",
+          "airline": "LATAM",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "travel_class": "Economy",
+          "flight_number": "LA 182",
+          "legroom": "71 cm",
+          "extensions": [
+            "Below average legroom (71 cm)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 169 kg"
+          ],
+          "plane_and_crew_by": "Latam Airlines Group"
+        }
+      ],
+      "total_duration": 158,
+      "carbon_emissions": {
+        "this_flight": 169000,
+        "typical_for_this_route": 174000,
+        "difference_percent": -3
+      },
+      "price": 249988,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+      "departure_token": "WyJDalJJUVVKNFptUm5TbXhWWm05QlVuUmZUbEZDUnkwdExTMHRMUzB0TFhaMGMyVXhNa0ZCUVVGQlIzTnVOMUJ2UnpkM2IyOUJFZ1ZNUVRFNE1ob0xDSVNoRHhBQUdnTkRURkE0SEhDaXdBRT0iLFtbIlNDTCIsIjIwMjctMDItMDUiLCJBUkkiLG51bGwsIkxBIiwiMTgyIl1dXQ=="
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "SCL",
+            "name": "Aeropuerto Internacional Arturo Merino Benítez"
+          },
+          "city": "Santiago",
+          "country": "Chile",
+          "country_code": "CL",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpDde4uka4doBsXbshQy4M_6et9NZ4XeEv9aoG8YinL-iQ73D-8RN_FUnvMZnHG6E-HkyVkW8_FQyAAA",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu8XbKo--iOQm3xQMbMlH3CvyC0_8ugOijIGErV6oc-P-94_9SCS4cCukIHsMudloel-9wvxUwcEtdupw_blbMqnBZHsdfxRBlxceNOVE"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "ARI",
+            "name": "Aeropuerto Internacional Chacalluta"
+          },
+          "city": "Arica",
+          "country": "Chile",
+          "country_code": "CL",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgj5l06W7BDYoB_nxrfVRMahdpe1QU1oOWeA_T8nS2UPB-tMO1kLFWzTkf_QOPoJxkWjmFUaZUGBOgeQ",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWtoqIcF-j6ljyHfjYhyAxpEZP8Yd-Xfd4Z7ZFthA_yyZTv-Fql5V6lp-_ZTzLEfSTItDhLfkgHyMn2EhX_8WA8noZuQRSd_fCHFlLO9c"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "ARI",
+            "name": "Aeropuerto Internacional Chacalluta"
+          },
+          "city": "Arica",
+          "country": "Chile",
+          "country_code": "CL",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgj5l06W7BDYoB_nxrfVRMahdpe1QU1oOWeA_T8nS2UPB-tMO1kLFWzTkf_QOPoJxkWjmFUaZUGBOgeQ",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWtoqIcF-j6ljyHfjYhyAxpEZP8Yd-Xfd4Z7ZFthA_yyZTv-Fql5V6lp-_ZTzLEfSTItDhLfkgHyMn2EhX_8WA8noZuQRSd_fCHFlLO9c"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "SCL",
+            "name": "Aeropuerto Internacional Arturo Merino Benítez"
+          },
+          "city": "Santiago",
+          "country": "Chile",
+          "country_code": "CL",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpDde4uka4doBsXbshQy4M_6et9NZ4XeEv9aoG8YinL-iQ73D-8RN_FUnvMZnHG6E-HkyVkW8_FQyAAA",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu8XbKo--iOQm3xQMbMlH3CvyC0_8ugOijIGErV6oc-P-94_9SCS4cCukIHsMudloel-9wvxUwcEtdupw_blbMqnBZHsdfxRBlxceNOVE"
+        }
+      ]
+    }
+  ]
+}
