@@ -1,0 +1,41 @@
+# Configuración del rastreador de vuelos.
+# Los umbrales se definen POR TRAMO. Si tipo_viaje es ida_vuelta,
+# el umbral efectivo es el doble (ver issue "Umbral por tramo").
+
+presupuesto_mensual: 250   # búsquedas del plan gratis de SerpApi
+reserva_pruebas: 70        # búsquedas que el cron nunca debe tocar
+
+busqueda:
+  currency: CLP
+  gl: cl
+  hl: es
+
+rutas:
+  - id: scl-ari
+    origen: SCL
+    destino: ARI
+    tipo_viaje: ida_vuelta          # ida_vuelta | solo_ida
+    alerta:
+      precio_maximo_tramo_clp: 65000    # ida y vuelta -> avisa bajo 130.000
+      bajo_rango_tipico_pct: 15         # o si está 15% bajo el mínimo típico
+
+  - id: scl-rio
+    origen: SCL
+    destino: GIG                    # probar "GIG,SDU" en la issue de exploración
+    tipo_viaje: ida_vuelta
+    alerta:
+      precio_maximo_tramo_clp: 130000   # ida y vuelta -> avisa bajo 260.000
+      bajo_rango_tipico_pct: 15
+
+fechas:
+  modo: movil                       # movil | fijo
+  # Modo movil: ida el primer viernes a partir de hoy + N días,
+  # vuelta "duracion_dias" después (9 = domingo de la semana siguiente).
+  dias_adelante: [45, 90]
+  duracion_dias: 9
+  # Modo fijo (alternativa):
+  # pares:
+  #   - ida: 2027-07-09
+  #     vuelta: 2027-07-18
+
+# Consumo estimado: 2 rutas x 2 pares de fechas x 1 vez al día x 30 días = 120 búsquedas/mes
