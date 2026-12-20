@@ -21,7 +21,7 @@ rutas:
 
   - id: scl-rio
     origen: SCL
-    destino: GIG                    # probar "GIG,SDU" en la issue de exploración
+    destino: GIG,SDU                # Galeão + Santos Dumont: misma búsqueda, más opciones (#3)
     tipo_viaje: ida_vuelta
     alerta:
       precio_maximo_tramo_clp: 130000   # ida y vuelta -> avisa bajo 260.000

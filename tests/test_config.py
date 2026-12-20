@@ -36,6 +36,7 @@ def test_el_rutas_yaml_del_repo_es_valido():
     assert [r.id for r in config.rutas] == ["scl-ari", "scl-rio"]
     assert config.rutas[0].precio_maximo_tramo_clp == 65000
     assert config.rutas[1].precio_maximo_tramo_clp == 130000
+    assert config.rutas[1].destino == "GIG,SDU"
     assert config.fechas.dias_adelante == (45, 90)
 
 
