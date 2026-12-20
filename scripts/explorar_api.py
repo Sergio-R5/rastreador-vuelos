@@ -24,15 +24,12 @@ from typing import Any
 import requests
 import yaml
 
+from tracker.config import proximo_viernes
+
 URL = "https://serpapi.com/search.json"
 RAIZ = Path(__file__).resolve().parent.parent
 FIXTURES = RAIZ / "tests" / "fixtures"
 REDACTADO = "<REDACTADO>"
-
-
-def proximo_viernes(desde: date) -> date:
-    """Primer viernes en o después de `desde`."""
-    return desde + timedelta(days=(4 - desde.weekday()) % 7)
 
 
 def limpiar(obj: Any, secreto: str) -> Any:

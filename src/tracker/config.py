@@ -7,7 +7,7 @@ un mensaje que dice exactamente qué campo revisar.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -46,6 +46,27 @@ class Config:
     @property
     def busquedas_disponibles(self) -> int:
         return self.presupuesto_mensual - self.reserva_pruebas
+
+
+def proximo_viernes(desde: date) -> date:
+    """Devuelve el primer viernes en o después de `desde`."""
+    return desde + timedelta(days=(4 - desde.weekday()) % 7)
+
+
+def calcular_pares(config: Config, hoy: date) -> list[ParFechas]:
+    """Calcula los pares de fechas configurados, descartando las idas ya pasadas."""
+    fechas = config.fechas
+    if fechas.modo == "fijo":
+        return [par for par in fechas.pares if par.ida >= hoy]
+    if fechas.modo != "movil":
+        raise ValueError(f"modo de fechas no soportado: {fechas.modo!r}")
+
+    pares = []
+    for dias in fechas.dias_adelante:
+        ida = proximo_viernes(hoy + timedelta(days=dias))
+        vuelta = ida + timedelta(days=fechas.duracion_dias)
+        pares.append(ParFechas(ida, vuelta))
+    return pares
 
 
 _FALTA = object()
