@@ -8,7 +8,7 @@ Uso:
     python scripts/crear_issues.py --dry-run       # muestra qué haría, sin tocar GitHub
 
 Es idempotente: si una issue con el mismo título ya existe, la salta.
-En un repo nuevo, las issues quedan numeradas igual que los archivos (01 -> #1).
+Los números en GitHub pueden no coincidir con los archivos si Dependabot ya abrió PRs.
 """
 
 from __future__ import annotations
@@ -73,8 +73,10 @@ def parsear(path: Path) -> Issue:
     return Issue(path.name, datos["title"], labels, datos["milestone"], cuerpo.strip() + "\n")
 
 
-def gh(*args: str, capturar: bool = True) -> str:
-    resultado = subprocess.run(["gh", *args], capture_output=capturar, text=True, encoding="utf-8")
+def gh(*args: str, entrada: str | None = None) -> str:
+    resultado = subprocess.run(
+        ["gh", *args], input=entrada, capture_output=True, text=True, encoding="utf-8"
+    )
     if resultado.returncode != 0:
         raise RuntimeError(f"gh {' '.join(args[:3])}... falló:\n{resultado.stderr}")
     return resultado.stdout or ""
@@ -99,7 +101,7 @@ def main() -> int:
         print("No encontré 'gh'. Instálalo desde https://cli.github.com y corre 'gh auth login'.")
         return 1
 
-    repo = args.repo or json.loads(gh("repo", "view", "--json", "nameWithOwner"))["nameWithOwner"]
+    repo = args.repo or json.loads(gh("api", "repos/{owner}/{repo}"))["full_name"]
     print(f"Repositorio: {repo}\n")
 
     print("Labels:")
@@ -136,44 +138,49 @@ def main() -> int:
         )
         print(f"  ✓ {titulo}")
 
+    # Se usa solo la API REST (gh api), no `gh issue`, para que funcione también
+    # en entornos donde GraphQL no está disponible.
+    numero_milestone = {
+        m["title"]: m["number"]
+        for m in json.loads(gh("api", f"repos/{repo}/milestones?state=all&per_page=100"))
+    }
+
     print("\nIssues:")
     ya_creadas = {
         x["title"]
-        for x in json.loads(
+        for x in map(
+            json.loads,
             gh(
-                "issue",
-                "list",
-                "--repo",
-                repo,
-                "--state",
-                "all",
-                "--limit",
-                "500",
-                "--json",
-                "title",
-            )
+                "api",
+                "--paginate",
+                f"repos/{repo}/issues?state=all&per_page=100",
+                "--jq",
+                ".[] | @json",
+            ).splitlines(),
         )
     }
     for i in issues:
         if i.titulo in ya_creadas:
             print(f"  = {i.titulo} (ya existía)")
             continue
-        comando = [
-            "issue",
-            "create",
-            "--repo",
-            repo,
-            "--title",
-            i.titulo,
-            "--body",
-            i.cuerpo,
-            "--milestone",
-            i.milestone,
-        ]
-        for label in i.labels:
-            comando += ["--label", label]
-        url = gh(*comando).strip()
-        print(f"  ✓ {url}  {i.titulo}")
+        datos = {
+            "title": i.titulo,
+            "body": i.cuerpo,
+            "labels": i.labels,
+            "milestone": numero_milestone[i.milestone],
+        }
+        creada = json.loads(
+            gh(
+                "api",
+                f"repos/{repo}/issues",
+                "--method",
+                "POST",
+                "--input",
+                "-",
+                entrada=json.dumps(datos),
+            )
+        )
+        print(f"  ✓ #{creada['number']}  {i.titulo}")
 
     print(
         "\nListo. Revisa las issues en GitHub y crea un Project (tablero) "
