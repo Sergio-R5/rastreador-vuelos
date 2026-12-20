@@ -1,9 +1,16 @@
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
 
-from tracker.config import ErrorConfig, cargar_config
+from tracker.config import (
+    Config,
+    ConfigBusqueda,
+    ConfigFechas,
+    ErrorConfig,
+    calcular_pares,
+    cargar_config,
+)
 from tracker.models import ParFechas, TipoViaje
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -29,6 +36,21 @@ def escribir(tmp_path, texto):
     archivo = tmp_path / "rutas.yaml"
     archivo.write_text(texto, encoding="utf-8")
     return archivo
+
+
+def config_fechas(modo, dias_adelante=(), duracion_dias=9, pares=()):
+    return Config(
+        presupuesto_mensual=250,
+        reserva_pruebas=70,
+        busqueda=ConfigBusqueda(),
+        rutas=(),
+        fechas=ConfigFechas(
+            modo=modo,
+            dias_adelante=dias_adelante,
+            duracion_dias=duracion_dias,
+            pares=pares,
+        ),
+    )
 
 
 def test_el_rutas_yaml_del_repo_es_valido():
@@ -60,6 +82,52 @@ def test_modo_fijo(tmp_path):
         ParFechas(date(2027, 7, 9), date(2027, 7, 18)),
         ParFechas(date(2027, 8, 1)),
     )
+
+
+@pytest.mark.parametrize(
+    ("hoy", "ida_esperada"),
+    [
+        (date(2027, 2, 1), date(2027, 2, 5)),  # lunes
+        (date(2027, 2, 5), date(2027, 2, 12)),  # viernes + 1 día
+        (date(2027, 2, 7), date(2027, 2, 12)),  # domingo
+    ],
+)
+def test_calcular_pares_movil_usa_el_primer_viernes(hoy, ida_esperada):
+    config = config_fechas("movil", dias_adelante=(1,), duracion_dias=9)
+
+    pares = calcular_pares(config, hoy)
+
+    assert pares == [ParFechas(ida_esperada, ida_esperada + timedelta(days=9))]
+
+
+def test_calcular_pares_movil_cruza_mes_y_ano():
+    config = config_fechas("movil", dias_adelante=(45,), duracion_dias=9)
+
+    pares = calcular_pares(config, date(2026, 12, 20))
+
+    assert pares == [ParFechas(date(2027, 2, 5), date(2027, 2, 14))]
+
+
+def test_calcular_pares_fijos_devuelve_los_pares_configurados():
+    configurados = (
+        ParFechas(date(2027, 7, 9), date(2027, 7, 18)),
+        ParFechas(date(2027, 8, 1)),
+    )
+    config = config_fechas("fijo", pares=configurados)
+
+    assert calcular_pares(config, date(2027, 6, 1)) == list(configurados)
+
+
+def test_calcular_pares_fijos_omite_idas_anteriores_a_hoy():
+    hoy = date(2027, 7, 9)
+    hoy_y_futuro = (
+        ParFechas(hoy - timedelta(days=1), hoy + timedelta(days=8)),
+        ParFechas(hoy, hoy + timedelta(days=9)),
+        ParFechas(hoy + timedelta(days=1), hoy + timedelta(days=10)),
+    )
+    config = config_fechas("fijo", pares=hoy_y_futuro)
+
+    assert calcular_pares(config, hoy) == list(hoy_y_futuro[1:])
 
 
 @pytest.mark.parametrize(
